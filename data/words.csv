@@ -44,7 +44,7 @@ English,d,doll,doll.png,doll.mp3,d_ll,
 English,c,car,car.png,car.mp3,c_r,
 English,b,box,box.png,box.mp3,b_x,
 English,b,bag,bag.png,bag.mp3,b_g,
-English,b,big,big.png,big.mp3,b_g,
+English,b,big,mario.png,big.mp3,b_g,
 English,b,ball,ball.png,ball.mp3,b_ll,
 English,b,bike,bike.png,bike.mp3,b_ke,
 English,b,book,book2.png,book.mp3,b__k,
@@ -55,7 +55,6 @@ English,l,leg,leg.png,leg.mp3,l_g,
 English,s,sand,sand.png,sand.mp3,s___,n,d
 English,s,santa,santa.png,santa.mp3,san__,t
 English,r,red,red.png,red.mp3,r_d
-English,r,rain,rain.png,rain.mp3,r_in
 English,e,elf,elf-z.png,elf.mp3,_lf
 Palavras,de,dedo,dedo.jpg,dedo.mp3,d_do,
 Palavras,el,anel,anel.jpg,anel.mp3,an__,l;m
