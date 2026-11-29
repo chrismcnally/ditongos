@@ -177,7 +177,7 @@ function clearAnswer() {
   filled = "";
   revealed = false;
   $("answer").textContent = "";
-  $("prompt").textContent = revealed ? x.word : completedPrompt(q);
+  //$("prompt").textContent = revealed ? x.word : completedPrompt(q);
   $("answer").textContent = revealed ? "Muito bem! " + x.word : "";
   $("reveal").textContent = revealed ? "🙈 Esconder" : "✨ Mostrar!";
   // allow this button to act like "esconder" perform that task
