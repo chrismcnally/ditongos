@@ -34,7 +34,7 @@ English,p,pink,pink.png,_ink.mp3,_ink,p
 English,p,pet,pet.png,pet.mp3,_et,p
 English,p,pen,pen.png,pen.mp3,__n,p
 English,m,milk,milk2.png,milk.mp3,_ilk,m
-English,m,moon,moon.png,moon.mp3,_oon,
+English,m,moon,moon.png,moon.mp3,_oon,m
 English,m,mop,mop.png,mop.mp3,_op,m
 English,r,rain,rain.png,rain.mp3,_ain,p;r
 English,t,ten,ten.png,ten.mp3,_en,t
@@ -51,9 +51,9 @@ English,b,book,book2.png,book.mp3,_ook,b
 English,b,bus,bus2.png,bus.mp3,_us,b
 English,h,hat,hat2.png,hat.mp3,_at,h
 English,k,kiss,kiss.png,kiss.mp3,ki__,s
-English,l,leg,leg.png,leg.mp3,_egl,
+English,l,leg,leg.png,leg.mp3,_eg,l
 English,s,sand,sand.png,sand.mp3,_and,n;d;s
-English,s,santa,santa.png,santa.mp3,_anta,t;s
+English,s,santa,santa.png,santa.mp3,_anta,s;t
 English,r,red,red.png,red.mp3,_ed,r
 English,e,elf,elf-z.png,elf.mp3,_lf
 Palavras,de,dedo,dedo.jpg,dedo.mp3,d_do,
